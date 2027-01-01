@@ -1,0 +1,13 @@
+{
+  "name": "yura-voice-simulator",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "test": "node --test test/app.test.cjs"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}

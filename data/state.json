@@ -1,0 +1,814 @@
+{
+  "presets": [
+    {
+      "id": 97,
+      "name": "Misaki Screams 6.3",
+      "params": {
+        "character": "美咲",
+        "selection": "絶叫",
+        "x": 0.68,
+        "y": 0.44,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.85
+      },
+      "createdAt": "2027-01-01T02:19:56.588Z"
+    },
+    {
+      "id": 48,
+      "name": "Lusha Breath 6.2",
+      "params": {
+        "character": "ルーシャ",
+        "selection": "吐息",
+        "x": 0.22648436717350082,
+        "y": 0.3254868528110452,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.85
+      },
+      "createdAt": "2026-12-31T19:27:55.530Z"
+    },
+    {
+      "id": 49,
+      "name": "Lusha Whisper 6.7",
+      "params": {
+        "character": "ルーシャ",
+        "selection": "囁き声",
+        "x": 0.5573809814453125,
+        "y": 0.343743661733774,
+        "breath": 0.35,
+        "pitch": 0.6,
+        "breathiness": 0.69,
+        "vibrato": 0.82,
+        "volume": 0.85
+      },
+      "createdAt": "2026-12-31T19:31:42.708Z"
+    },
+    {
+      "id": 50,
+      "name": "Lusha Commentary 2.9",
+      "params": {
+        "character": "ルーシャ",
+        "selection": "実況",
+        "x": 0.48457430793819717,
+        "y": 0.8631183330829327,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.85
+      },
+      "createdAt": "2026-12-31T19:38:20.711Z"
+    },
+    {
+      "id": 51,
+      "name": "Misaki Groaning Whisper 4.2",
+      "params": {
+        "character": "美咲",
+        "selection": "唸り囁ぎ",
+        "x": 0.1853526220614828,
+        "y": 0.59,
+        "breath": 0.35,
+        "pitch": -1.2,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.09
+      },
+      "createdAt": "2026-12-31T19:50:25.399Z"
+    },
+    {
+      "id": 52,
+      "name": "Misaki Breath 5.9",
+      "params": {
+        "character": "美咲",
+        "selection": "吐息",
+        "x": 0.947491455078125,
+        "y": 0.5708709716796875,
+        "breath": 0,
+        "pitch": 3.3,
+        "breathiness": 0,
+        "vibrato": 0.32,
+        "volume": 0.85
+      },
+      "createdAt": "2026-12-31T20:07:46.534Z"
+    },
+    {
+      "id": 53,
+      "name": "Misaki Short Sounds 4.1",
+      "params": {
+        "character": "美咲",
+        "selection": "短音",
+        "x": 0.23713284452710237,
+        "y": 0.6259472186748798,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.85
+      },
+      "createdAt": "2026-12-31T20:18:37.624Z"
+    },
+    {
+      "id": 54,
+      "name": "Misaki Short Sounds 4.1",
+      "params": {
+        "character": "美咲",
+        "selection": "短音",
+        "x": 0.23713284452710237,
+        "y": 0.6259472186748798,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.85
+      },
+      "createdAt": "2026-12-31T20:18:39.173Z"
+    },
+    {
+      "id": 56,
+      "name": "Lusha Mix 7.8",
+      "params": {
+        "character": "ルーシャ",
+        "selection": "ミックス",
+        "x": 0.5986394409535578,
+        "y": 0.1961938711313101,
+        "breath": 0.35,
+        "pitch": -3,
+        "breathiness": 0.63,
+        "vibrato": 0.2,
+        "volume": 0.85
+      },
+      "createdAt": "2026-12-31T20:41:07.034Z"
+    },
+    {
+      "id": 57,
+      "name": "Lusha E 7.5",
+      "params": {
+        "character": "ルーシャ",
+        "selection": "え",
+        "x": 0.6183889148952624,
+        "y": 0.2512661194305481,
+        "breath": 1,
+        "pitch": -3.7,
+        "breathiness": 1,
+        "vibrato": 0.41,
+        "volume": 0.85
+      },
+      "createdAt": "2026-12-31T21:00:03.323Z"
+    },
+    {
+      "id": 58,
+      "name": "Lusha E 6.1",
+      "params": {
+        "character": "ルーシャ",
+        "selection": "え",
+        "x": 0.34366353440582786,
+        "y": 0.36649295474046156,
+        "breath": 1,
+        "pitch": -3.7,
+        "breathiness": 1,
+        "vibrato": 0.41,
+        "volume": 0.85
+      },
+      "createdAt": "2026-12-31T21:00:06.558Z"
+    },
+    {
+      "id": 59,
+      "name": "Lusha Mix 7.8",
+      "params": {
+        "character": "ルーシャ",
+        "selection": "ミックス",
+        "x": 0.5986394409535578,
+        "y": 0.1961938711313101,
+        "breath": 0.35,
+        "pitch": -3,
+        "breathiness": 0.63,
+        "vibrato": 0.2,
+        "volume": 0.85
+      },
+      "createdAt": "2026-12-31T21:19:19.332Z"
+    },
+    {
+      "id": 60,
+      "name": "Lusha Whisper 6.7",
+      "params": {
+        "character": "ルーシャ",
+        "selection": "囁き声",
+        "x": 0.5573809814453125,
+        "y": 0.343743661733774,
+        "breath": 0.35,
+        "pitch": 0.6,
+        "breathiness": 0.69,
+        "vibrato": 0.82,
+        "volume": 0.85
+      },
+      "createdAt": "2026-12-31T21:24:22.041Z"
+    },
+    {
+      "id": 61,
+      "name": "Lusha Covered Mouth 6.2",
+      "params": {
+        "character": "ルーシャ",
+        "selection": "口を抑えて系",
+        "x": 0.22648436717350082,
+        "y": 0.3254868528110452,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.85
+      },
+      "createdAt": "2026-12-31T21:30:07.346Z"
+    },
+    {
+      "id": 62,
+      "name": "Misaki Breath 4.9",
+      "params": {
+        "character": "美咲",
+        "selection": "吐息",
+        "x": 0.7636816961403369,
+        "y": 0.6582782766073876,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.85
+      },
+      "createdAt": "2026-12-31T21:37:37.866Z"
+    },
+    {
+      "id": 63,
+      "name": "Misaki Mix 7.4",
+      "params": {
+        "character": "美咲",
+        "selection": "ミックス",
+        "x": 0.741504307053669,
+        "y": 0.2996024965313247,
+        "breath": 0.35,
+        "pitch": 0.1,
+        "breathiness": 0.49,
+        "vibrato": 0.31,
+        "volume": 0.85
+      },
+      "createdAt": "2026-12-31T21:38:27.976Z"
+    },
+    {
+      "id": 65,
+      "name": "Misaki Breath 7.2",
+      "params": {
+        "character": "美咲",
+        "selection": "吐息",
+        "x": 0.6076923076923076,
+        "y": 0.2865384615384615,
+        "breath": 0.47,
+        "pitch": 3.3,
+        "breathiness": 0.41,
+        "vibrato": 0.67,
+        "volume": 0.52
+      },
+      "createdAt": "2026-12-31T22:22:29.044Z"
+    },
+    {
+      "id": 66,
+      "name": "Lusha Covered Mouth 2.8",
+      "params": {
+        "character": "ルーシャ",
+        "selection": "口を抑えて系",
+        "x": 0.31600361663652804,
+        "y": 0.8333333333333334,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0
+      },
+      "createdAt": "2026-12-31T22:35:54.671Z"
+    },
+    {
+      "id": 69,
+      "name": "Misaki Breath 8",
+      "params": {
+        "character": "美咲",
+        "selection": "吐息",
+        "x": 0.1265197036265657,
+        "y": 0.0328576894906851,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.85
+      },
+      "createdAt": "2026-12-31T23:15:19.751Z"
+    },
+    {
+      "id": 71,
+      "name": "Misaki Screams 6.3",
+      "params": {
+        "character": "美咲",
+        "selection": "絶叫",
+        "x": 0.68,
+        "y": 0.44,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.26
+      },
+      "createdAt": "2026-12-31T23:55:08.472Z"
+    },
+    {
+      "id": 72,
+      "name": "Lusha Oho Voice 6.3",
+      "params": {
+        "character": "ルーシャ",
+        "selection": "オホ声",
+        "x": 0.68,
+        "y": 0.44,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.85
+      },
+      "createdAt": "2027-01-01T00:08:05.408Z"
+    },
+    {
+      "id": 73,
+      "name": "Misaki Oho Voice 4.9",
+      "params": {
+        "character": "美咲",
+        "selection": "オホ声",
+        "x": 0.5525565212224262,
+        "y": 0.6015656969083605,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.85
+      },
+      "createdAt": "2027-01-01T00:16:13.117Z"
+    },
+    {
+      "id": 74,
+      "name": "Misaki Sensitive 3.5",
+      "params": {
+        "character": "美咲",
+        "selection": "潤点系",
+        "x": 0.36624872330882013,
+        "y": 0.7508699677120256,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.03
+      },
+      "createdAt": "2027-01-01T00:22:37.026Z"
+    },
+    {
+      "id": 75,
+      "name": "Misaki Ahe Voice 6.3",
+      "params": {
+        "character": "美咲",
+        "selection": "アヘ声",
+        "x": 0.68,
+        "y": 0.44,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.85
+      },
+      "createdAt": "2027-01-01T00:30:24.514Z"
+    },
+    {
+      "id": 76,
+      "name": "Misaki Short Sounds 5.1",
+      "params": {
+        "character": "美咲",
+        "selection": "短音",
+        "x": 0.44668114489011523,
+        "y": 0.5411172720102163,
+        "breath": 0.67,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.59
+      },
+      "createdAt": "2027-01-01T00:30:40.126Z"
+    },
+    {
+      "id": 77,
+      "name": "Misaki Covered Mouth 7.3",
+      "params": {
+        "character": "美咲",
+        "selection": "口を抑えて系",
+        "x": 0.800777424181168,
+        "y": 0.329487184377817,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.85
+      },
+      "createdAt": "2027-01-01T00:30:56.152Z"
+    },
+    {
+      "id": 81,
+      "name": "Misaki Oho Voice 7.3",
+      "params": {
+        "character": "美咲",
+        "selection": "オホ声",
+        "x": 0.708333362232555,
+        "y": 0.2996795654296875,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.85
+      },
+      "createdAt": "2027-01-01T00:41:18.012Z"
+    },
+    {
+      "id": 82,
+      "name": "Misaki Moans 6.3",
+      "params": {
+        "character": "美咲",
+        "selection": "うめき声",
+        "x": 0.68,
+        "y": 0.44,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.77,
+        "vibrato": 0.3,
+        "volume": 0.85
+      },
+      "createdAt": "2027-01-01T00:43:25.550Z"
+    },
+    {
+      "id": 83,
+      "name": "Lusha Mix 6.3",
+      "params": {
+        "character": "ルーシャ",
+        "selection": "ミックス",
+        "x": 0.68,
+        "y": 0.44,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.85
+      },
+      "createdAt": "2027-01-01T00:44:50.776Z"
+    },
+    {
+      "id": 84,
+      "name": "Misaki Groaning Whisper 9.8",
+      "params": {
+        "character": "美咲",
+        "selection": "唸り囁ぎ",
+        "x": 0.9180392944462256,
+        "y": 0,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.85
+      },
+      "createdAt": "2027-01-01T00:46:55.881Z"
+    },
+    {
+      "id": 85,
+      "name": "Lusha Short Sounds 5.8",
+      "params": {
+        "character": "ルーシャ",
+        "selection": "短音",
+        "x": 0.5063291139240507,
+        "y": 0.4633333333333333,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 1
+      },
+      "createdAt": "2027-01-01T01:03:25.135Z"
+    },
+    {
+      "id": 86,
+      "name": "Misaki Oho Voice 6.3",
+      "params": {
+        "character": "美咲",
+        "selection": "オホ声",
+        "x": 0.68,
+        "y": 0.44,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.85
+      },
+      "createdAt": "2027-01-01T01:17:13.824Z"
+    },
+    {
+      "id": 87,
+      "name": "Lusha Whisper 6.7",
+      "params": {
+        "character": "ルーシャ",
+        "selection": "囁き声",
+        "x": 0.5573809814453125,
+        "y": 0.343743661733774,
+        "breath": 0.35,
+        "pitch": 0.6,
+        "breathiness": 0.69,
+        "vibrato": 0.82,
+        "volume": 0.85
+      },
+      "createdAt": "2027-01-01T01:23:06.763Z"
+    },
+    {
+      "id": 88,
+      "name": "Misaki Groaning Whisper 8.1",
+      "params": {
+        "character": "美咲",
+        "selection": "唸り囁ぎ",
+        "x": 0.8058711832219904,
+        "y": 0.22147439809945912,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 1
+      },
+      "createdAt": "2027-01-01T01:30:40.001Z"
+    },
+    {
+      "id": 89,
+      "name": "Misaki Groaning Whisper 8.1",
+      "params": {
+        "character": "美咲",
+        "selection": "唸り囁ぎ",
+        "x": 0.8058711832219904,
+        "y": 0.22147439809945912,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 1
+      },
+      "createdAt": "2027-01-01T01:30:41.174Z"
+    },
+    {
+      "id": 90,
+      "name": "Lusha Breath 4.1",
+      "params": {
+        "character": "ルーシャ",
+        "selection": "吐息",
+        "x": 0.40445973951535935,
+        "y": 0.6817766549289616,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.85
+      },
+      "createdAt": "2027-01-01T01:43:09.300Z"
+    },
+    {
+      "id": 91,
+      "name": "Misaki Sensitive 1.1",
+      "params": {
+        "character": "美咲",
+        "selection": "潤点系",
+        "x": 0.05836467231738097,
+        "y": 1,
+        "breath": 0.52,
+        "pitch": 2.1,
+        "breathiness": 0.6,
+        "vibrato": 0.82,
+        "volume": 0.43
+      },
+      "createdAt": "2027-01-01T01:45:36.747Z"
+    },
+    {
+      "id": 92,
+      "name": "Misaki Oho Voice 5",
+      "params": {
+        "character": "美咲",
+        "selection": "オホ声",
+        "x": 0.41228071513928866,
+        "y": 0.5436298076923077,
+        "breath": 0.52,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.43
+      },
+      "createdAt": "2027-01-01T01:50:27.690Z"
+    },
+    {
+      "id": 93,
+      "name": "Misaki Breath 10",
+      "params": {
+        "character": "美咲",
+        "selection": "吐息",
+        "x": 0.9876893650401722,
+        "y": 0,
+        "breath": 0.52,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.43
+      },
+      "createdAt": "2027-01-01T01:55:21.433Z"
+    },
+    {
+      "id": 94,
+      "name": "Misaki Moans 3.6",
+      "params": {
+        "character": "美咲",
+        "selection": "うめき声",
+        "x": 0.15400975783982462,
+        "y": 0.6688319753021593,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.85
+      },
+      "createdAt": "2027-01-01T01:55:33.486Z"
+    },
+    {
+      "id": 95,
+      "name": "Misaki Sensitive 4.8",
+      "params": {
+        "character": "美咲",
+        "selection": "潤点系",
+        "x": 0.9232954545454546,
+        "y": 0.7227564885066106,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.85
+      },
+      "createdAt": "2027-01-01T02:09:45.945Z"
+    },
+    {
+      "id": 96,
+      "name": "Misaki Sensitive 4.8",
+      "params": {
+        "character": "美咲",
+        "selection": "潤点系",
+        "x": 0.9232954545454546,
+        "y": 0.7227564885066106,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.85
+      },
+      "createdAt": "2027-01-01T02:11:00.473Z"
+    }
+  ],
+  "pads": [
+    {
+      "slot": 0,
+      "label": "オホ声",
+      "level": 5,
+      "duration": 1.6,
+      "params": {
+        "character": "美咲",
+        "selection": "オホ声",
+        "x": 0.41228071513928866,
+        "y": 0.5436298076923077,
+        "breath": 0.52,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.43
+      }
+    },
+    {
+      "slot": 1,
+      "label": "囁き声",
+      "level": 5.9,
+      "duration": 1.6,
+      "params": {
+        "character": "美咲",
+        "selection": "囁き声",
+        "x": 0.32742123268013845,
+        "y": 0.39482428519563306,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.85
+      }
+    },
+    {
+      "slot": 2,
+      "label": "囁き声",
+      "level": 5.9,
+      "duration": 1.6,
+      "params": {
+        "character": "美咲",
+        "selection": "囁き声",
+        "x": 0.32742123268013845,
+        "y": 0.39482428519563306,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.85
+      }
+    },
+    {
+      "slot": 3,
+      "label": "囁き声",
+      "level": 5.9,
+      "duration": 1.6,
+      "params": {
+        "character": "美咲",
+        "selection": "囁き声",
+        "x": 0.32742123268013845,
+        "y": 0.39482428519563306,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.85
+      }
+    },
+    {
+      "slot": 4,
+      "label": "囁き声",
+      "level": 5.9,
+      "duration": 1.6,
+      "params": {
+        "character": "美咲",
+        "selection": "囁き声",
+        "x": 0.32742123268013845,
+        "y": 0.39482428519563306,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.85
+      }
+    },
+    {
+      "slot": 5,
+      "label": "口を抑えて系",
+      "level": 2.7,
+      "duration": 1.6,
+      "params": {
+        "character": "ルーシャ",
+        "selection": "口を抑えて系",
+        "x": 0.1397349683544304,
+        "y": 0.791171875,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.85
+      }
+    },
+    {
+      "slot": 6,
+      "label": "口を抑えて系",
+      "level": 2.7,
+      "duration": 1.6,
+      "params": {
+        "character": "ルーシャ",
+        "selection": "口を抑えて系",
+        "x": 0.1397349683544304,
+        "y": 0.791171875,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.85
+      }
+    },
+    {
+      "slot": 7,
+      "label": "囁き声",
+      "level": 5.9,
+      "duration": 1.6,
+      "params": {
+        "character": "美咲",
+        "selection": "囁き声",
+        "x": 0.32742123268013845,
+        "y": 0.39482428519563306,
+        "breath": 0.35,
+        "pitch": 0,
+        "breathiness": 0.4,
+        "vibrato": 0.3,
+        "volume": 0.85
+      }
+    }
+  ]
+}
